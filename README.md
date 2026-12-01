@@ -1,3 +1,7 @@
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/wangentong50-cmyk/review-your-human-makefun/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/wangentong50-cmyk/review-your-human-makefun/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+
 # Review Your Human in One Line
 
 [![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
