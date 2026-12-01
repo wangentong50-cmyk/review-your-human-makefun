@@ -1,13 +1,13 @@
-// Review Your Human, In One Line — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// A pet reviews its human in one line: two stars, generous.
+// The human feeds at 3 a.m. like a raccoon, yet still chases a red dot
+// that has never once been caught. The pet is not impressed.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE =
-  `★☆☆☆☆ My human feeds me late, then acts surprised when I sit on the keyboard. Promoted to management anyway.`;
+const review = {
+  stars: 2,
+  text: "Two stars: opens the treat bag at 3 a.m. like a raccoon in a heist movie, but still hasn't figured out that the red dot cannot be caught.",
+};
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+writeFileSync("/output/entry.txt", review.text, "utf8");
+console.log(review.text);
