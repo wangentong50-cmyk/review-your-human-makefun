@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `★★☆☆☆ My human feeds me late, then acts surprised when I sit on the keyboard. Management material, honestly.`;
+  `★☆☆☆☆ My human feeds me late, then acts surprised when I sit on the keyboard. Promoted to management anyway.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
